@@ -1,0 +1,61 @@
+<html>
+
+<head>
+    <title>Simple selector</title>
+    <style>
+        /*element selector*/
+        p {
+            color: white;
+
+        }
+
+        body {
+            background-color: #2c3e50;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 40px;
+        }
+
+        q {
+            color: rgb(61, 16, 47);
+        }
+
+        /* id selector*/
+        #vikram {
+            color: blue;
+            font-size: 20px;
+        }
+
+        /*class selector*/
+        .vikram {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+            font-style: inherit;
+        }
+
+        /*grouping selector*/
+        p,
+        q,
+        .vikram {
+            color: white;
+            font-size: 28px;
+            font-weight: 700;
+            font-style: italic;
+        }
+
+        /*universal selector*/
+        * {
+            font-style: oblique;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <p>This is a paragraph.</p>
+    <q>This is a quote.</q>
+    <p class="vikram">This is a paragraph with a class.</p>
+    <p id="vikram">This is a paragraph with an id.</p>
+</body>
+
+</html>

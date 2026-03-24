@@ -1,0 +1,11 @@
+var studentName = "charan";
+var age = 20;
+var isStudent = true;
+var data = "America yaaa";
+data = 20;
+var data2 = "America yaaa";
+console.log(studentName);
+console.log(age);
+console.log(isStudent);
+console.log(data);
+console.log(data2);

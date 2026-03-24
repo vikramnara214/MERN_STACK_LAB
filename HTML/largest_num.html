@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>largest number</title>
+</head>
+
+<body>
+    <h2>largest number</h2>
+    <button onclick="showoutput()">click me</button>
+    <script>
+        function showoutput() {
+            var num1 = parseInt(prompt("enter first number"));
+            var num2 = parseInt(prompt("enter second number"));
+            var num3 = parseInt(prompt("enter third number"));
+            if (num1 == num2 && num2 == num3) {
+                document.write("all numbers are equal");
+                alert("all numbers are equal");
+            }
+            else {
+                var largest = Math.max(num1, num2, num3);
+                document.write("largest number is" + largest);
+                alert("largest number is" + largest);
+            }
+        }
+    </script>
+</body>
+
+</html>

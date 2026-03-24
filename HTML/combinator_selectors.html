@@ -1,0 +1,45 @@
+<html>
+
+<head>
+    <title>Combinator Selectors</title>
+    <style>
+        /*descendant selector(space)*/
+        div p {
+            color: red;
+        }
+
+        /*child selector(>)*/
+        ol>li {
+            color: blue;
+        }
+
+        /*adjacent sibling selector(+) */
+        h1+p {
+            color: green;
+        }
+
+        /*general sibling selector(~) */
+        h1~p {
+            color: purple;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Combinators Example</h1>
+    <p>Adjacent sibling paragraph.</p>
+    <p>General sibling paragraph.</p>
+
+    <div>
+        <p>Descendant paragraph inside a div.</p>
+    </div>
+
+    <ol>
+        <li>Child list item 1</li>
+        <li>Child list item 2</li>
+    </ol>
+
+
+</body>
+
+</html>
